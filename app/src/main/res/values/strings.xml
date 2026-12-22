@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Gökyüzü</string>
+    <string name="app_tagline">MGM verileriyle anlık hava durumu ve akıllı widget\'lar</string>
+
+    <!-- Navigation -->
+    <string name="nav_weather">Hava</string>
+    <string name="nav_cities">Şehirler</string>
+    <string name="nav_widgets">Widget\'lar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Widgets Metadata -->
+    <string name="widget_compact_label">Gökyüzü • Anlık Durum</string>
+    <string name="widget_compact_desc">Yatay şerit (4×1) veya kare (2×2) olarak boyutlandırılabilen anlık sıcaklık, hava ikonu ve günün en yüksek/düşük değerleri.</string>
+    <string name="widget_hourly_label">Gökyüzü • Saatlik Akış</string>
+    <string name="widget_hourly_desc">Yatay genişliğe uyum sağlayan anlık durum ve saatlik MGM hava tahmini şeridi.</string>
+    <string name="widget_daily_label">Gökyüzü • Haftalık Tahmin</string>
+    <string name="widget_daily_desc">Yatay sütun (4×2) veya dikey liste (4×3) düzenine uyumlu MGM çok günlük tahmini.</string>
+    <string name="widget_telemetry_label">Gökyüzü • Detaylı Hava Paneli</string>
+    <string name="widget_telemetry_desc">Sıcaklık, nem, rüzgar, basınç ve yağış verilerini tek satır veya geniş panelde gösteren MGM widget\'ı.</string>
+
+    <!-- Attribution & Disclaimer -->
+    <string name="mgm_attribution_short">Veri kaynağı: MGM</string>
+    <string name="mgm_attribution_full">Bu uygulama meteorolojik verilerini T.C. Meteoroloji Genel Müdürlüğü (mgm.gov.tr) kamuya açık web servislerinden almaktadır. Gökyüzü bağımsız bir uygulamadır ve resmi bir kurum uygulaması değildir.</string>
+
+    <!-- General UI -->
+    <string name="action_refresh">Yenile</string>
+    <string name="action_retry">Tekrar Dene</string>
+    <string name="action_add_to_home">Ana Ekrana Ekle</string>
+    <string name="action_find_location">Konumumu Bul</string>
+    <string name="action_update_widgets">Widget\'ları Şimdi Güncelle</string>
+    <string name="status_offline_cache">Çevrimdışı • Önbellek verisi</string>
+    <string name="status_live_mgm">Canlı • MGM Verisi</string>
+    <string name="error_network_mgm">MGM servisine şu an ulaşılamıyor. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="search_city_hint">81 il veya ilçe ara...</string>
+    <string name="location_permission_denied">Konum izni verilmedi. İstediğiniz ili arama listesinden seçebilirsiniz.</string>
+    <string name="widget_pin_success">Widget ekleme penceresi açıldı.</string>
+    <string name="widget_pin_fallback">Başlatıcınız doğrudan eklemeyi desteklemiyor. Ana ekrana uzun basıp Widget\'lar bölümünden Gökyüzü\'nü seçin.</string>
+</resources>

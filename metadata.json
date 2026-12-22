@@ -1,0 +1,6 @@
+{
+  "name": "Gökyüzü",
+  "description": "Meteoroloji Genel Müdürlüğü (MGM) verilerini kaynak alan çoklu ana ekran widget'lı hava durumu uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
